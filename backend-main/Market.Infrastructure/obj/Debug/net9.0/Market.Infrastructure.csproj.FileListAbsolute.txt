@@ -1,0 +1,69 @@
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfo.cs
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.sourcelink.json
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.deps.json
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.I.E5797E2D.Up2Date
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\refint\Market.Infrastructure.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Infrastructure\obj\Debug\net9.0\ref\Market.Infrastructure.dll
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.deps.json
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.dll
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.pdb
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.dll
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Projects\Market\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.pdb
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfo.cs
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.I.E5797E2D.Up2Date
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.dll
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\refint\Market.Infrastructure.dll
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.pdb
+C:\Projects\Market\Market.Infrastructure\obj\Debug\net9.0\ref\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.deps.json
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfo.cs
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.I.E5797E2D.Up2Date
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\refint\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Infrastructure\obj\Debug\net9.0\ref\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.deps.json
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Infrastructure.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\bin\Debug\net9.0\Market.Domain.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.AssemblyInfo.cs
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.I.E5797E2D.Up2Date
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\refint\Market.Infrastructure.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\Market.Infrastructure.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Infrastructure\obj\Debug\net9.0\ref\Market.Infrastructure.dll

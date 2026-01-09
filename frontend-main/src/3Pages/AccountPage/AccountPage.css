@@ -1,0 +1,194 @@
+@import url('./role-theme.css');
+
+.personal_cabinet.centered_page.grey {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 44px;
+    width: 100%;
+    min-height: 600px;
+    background: #f8f7fa;
+    margin: 0 auto 0 auto;
+    padding: 3em 0 2.5em 0;
+    box-sizing: border-box;
+}
+
+.profile-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 270px;
+    margin-top: 35px;
+    margin-right: 35px;
+}
+.profile-title {
+    font-size: 2.2em;
+    font-weight: 400;
+    color: #2C3950;
+    margin-bottom: 1.3em;
+    text-align: center;
+}
+.profile-avatar-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profile-avatar-action {
+    margin-top: 1em;
+    color: #38874D;
+    font-size: 1em;
+    font-weight: 500;
+    padding: 0.5em 0.9em;
+    background: #e6f3e6;
+    border-radius: 8px;
+    margin-bottom: 0.5em;
+}
+
+.profile-card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px 0 rgba(34,37,39,0.10);
+    padding: 2.3em 2.6em 1.8em 2.6em;
+    max-width: 680px;
+    min-width: 390px;
+    flex: 1 1 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9em;
+    min-height: 360px;
+}
+
+.profile-row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-bottom: 0.2em;
+}
+.profile-header-row {
+    margin-bottom: 0.6em;
+    margin-top: 0.5em;
+}
+.profile-header {
+    flex: 1 1 33%;
+    font-size: 1.04em;
+    color: #444;
+    font-weight: 500;
+    opacity: 0.8;
+}
+.profile-cell {
+    flex: 1 1 33%;
+    font-size: 1.14em;
+    color: #343;
+    font-weight: 500;
+    align-items: center;
+    display: flex;
+}
+.status-col {
+    min-width: 180px;
+    max-width: 200px;
+    justify-content: flex-end;
+}
+.status-badge {
+    border-radius: 9999px;
+    background: #4CCD92;
+    color: #fff;
+    padding: 0.25em 1.4em;
+    font-size: 0.96em;
+    font-weight: 500;
+    margin-bottom: 0.6em;
+    display: inline-block;
+    margin-right: 0.6em;
+}
+.status-badge.customer { background: #6DD3F8; }
+.status-badge.contractor { background: #42BF87; }
+.profile-subcell {
+    flex: 1 1 33%;
+    font-size: 0.98em;
+    color: #333;
+    opacity: 0.96;
+    line-height: 1.35em;
+    padding-bottom: 0.4em;
+}
+.profile-subcell > span { font-weight: 500; color: #232a33; display: inline-block; margin-top: 0.2em; }
+.subscription-badge {
+    display: inline-block;
+    background: #f4f4f4;
+    color: #50c878;
+    padding: 0.25em 1.0em;
+    border-radius: 8px;
+    font-size: 1.12em;
+    margin-top: 0.45em;
+    margin-bottom: 0.2em;
+    font-weight: 500;
+}
+.subscription-date {
+    color: #989;
+    font-size: 0.98em;
+    opacity: 0.85;
+    margin: 0.2em 0 0.4em 0;
+}
+.profile-sub-link {
+    color: #7B68EE;
+    font-size: 1em;
+    margin-left: 0;
+    text-decoration: underline;
+    margin-top: 0.45em;
+    display: block;
+}
+.profile-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 1.9em;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 1.5em;
+}
+.profile-orders-link {
+    color: #3a74dd;
+    font-weight: 400;
+    font-size: 1.1em;
+    text-decoration: underline;
+}
+.profile-footer-actions {
+    display: flex;
+    gap: 1.2em;
+}
+.logout_button {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.5rem 1.5rem;
+    background-color: transparent;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #666;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.2s;
+    font-weight: 400;
+}
+.logout_button:hover {
+    background-color: #e6f3e6;
+    border-color: #46b97b;
+    color: #1b5d45;
+}
+
+/* Мобила и планшет */
+@media (max-width: 1080px) {
+    .personal_cabinet.centered_page.grey {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding-left: 1vw;
+        padding-right: 1vw;
+    }
+    .profile-left { margin: 0 0 28px 0; }
+    .profile-card { min-width: 260px; width: 98vw; padding: 1.4em; }
+}
+@media (max-width:660px){
+    .profile-title { font-size:1.2em; }
+    .profile-card { padding: .7em .7em 1.2em .7em;}
+    .profile-row { flex-direction:column; gap:2px; }
+    .profile-header, .status-col, .profile-cell, .profile-subcell { font-size:1em;}
+}

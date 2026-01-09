@@ -1,0 +1,68 @@
+.toggle_switch_container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+.toggle_switch_label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 0.8em;
+    position: relative;
+}
+
+.toggle_switch_input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle_switch_slider {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+    background-color: #ccc;
+    border-radius: 34px;
+    transition: background-color 0.3s;
+    flex-shrink: 0;
+}
+
+.toggle_switch_slider::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.toggle_switch_input:checked + .toggle_switch_slider {
+    background-color: #2C3950;
+}
+
+.toggle_switch_input:checked + .toggle_switch_slider::before {
+    transform: translateX(24px);
+}
+
+.toggle_switch_text {
+    color: #2C3950;
+    font-size: 0.95em;
+    line-height: 1.4;
+}
+
+.toggle_switch_link {
+    color: #1B89DD;
+    text-decoration: none;
+}
+
+.toggle_switch_link:hover {
+    text-decoration: underline;
+}
+

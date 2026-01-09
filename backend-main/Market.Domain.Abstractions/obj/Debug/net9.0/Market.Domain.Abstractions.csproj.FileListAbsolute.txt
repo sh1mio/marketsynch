@@ -1,0 +1,45 @@
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.deps.json
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfoInputs.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfo.cs
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.sourcelink.json
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\refint\Market.Domain.Abstractions.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain.Abstractions\obj\Debug\net9.0\ref\Market.Domain.Abstractions.dll
+C:\Projects\Market\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.deps.json
+C:\Projects\Market\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Projects\Market\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfoInputs.cache
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfo.cs
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.csproj.CoreCompileInputs.cache
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\refint\Market.Domain.Abstractions.dll
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Projects\Market\Market.Domain.Abstractions\obj\Debug\net9.0\ref\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.deps.json
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfoInputs.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfo.cs
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\refint\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\ref\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.deps.json
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfoInputs.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.AssemblyInfo.cs
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\refint\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain.Abstractions\obj\Debug\net9.0\ref\Market.Domain.Abstractions.dll

@@ -1,0 +1,92 @@
+.orders_list_container {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 300px);
+    background-color: #f5f5f5;
+    padding-bottom: 2em;
+}
+
+.orders {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+    margin-inline: auto;
+    max-width: 1200px;
+    width: 100%;
+    padding: 2em 1em;
+    gap: 20px;
+}
+
+.no_orders {
+    text-align: center;
+    padding: 3em 1em;
+    color: #666;
+    font-size: 1.2em;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+
+.pagination_btn {
+    padding: 10px 24px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #2C3950;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-width: 100px;
+}
+
+.pagination_btn:hover:not(:disabled) {
+    background-color: #f5f5f5;
+    border-color: #bbb;
+}
+
+.pagination_btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination_btn.current {
+    background-color: #50C878;
+    color: white;
+    border-color: #50C878;
+    cursor: default;
+}
+
+.pagination_btn.current:disabled {
+    opacity: 1;
+}
+
+@media (max-width: 1200px) {
+    .orders {
+        margin-inline: 2em;
+    }
+}
+
+@media (max-width: 768px) {
+    .orders {
+        margin-inline: 1em;
+        padding: 1em 0.5em;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+    }
+    
+    .pagination_btn {
+        min-width: 80px;
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}

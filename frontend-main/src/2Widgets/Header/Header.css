@@ -1,0 +1,104 @@
+header {
+    height: 100%;
+}
+
+.header-top {
+    display: flex;
+    background-color:#2C3950;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 7.5em;
+    padding-right: 7.5em;
+    padding-block: 0.3em;
+    gap: 1em;
+}
+
+.header-location {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.header-contacts {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.header-contacts a {
+    color: white;
+    text-decoration: none;
+}
+
+.header-call-link {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.header-call-link:hover {
+    text-decoration: underline;
+}
+
+.header-bottom {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 2em;
+    padding-inline: 1vw;
+    background-color: white;
+    box-shadow: 0px 4px 4px 0px #7C7E6340;
+}
+
+header menu {
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+    align-items: center;
+}
+
+.account_button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.header-location-select {
+  background: #fff;
+  color: #2C3950;
+  border: none;
+  border-radius: 7px;
+  padding: 0.25em 2em 0.25em 0.7em;
+  font-size: 1em;
+  outline: none;
+  min-width: 11em;
+  max-width: 21em;
+  height: 2.05em;
+  margin-left: 0.2em;
+  box-shadow: 0 1px 3px #0000000E;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  position: relative;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="%23333" height="16" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 0.5em center;
+  background-size: 1.25em 1.25em;
+  transition: box-shadow 0.22s;
+}
+
+.header-location-select:focus {
+  box-shadow: 0 2px 6px #50C87844;
+}
+
+.header-location-select:hover {
+  background-color: #f0f7f3;
+  box-shadow: 0 2px 8px #50C87822;
+}
+
+.header-location-select:disabled {
+  color: #bbb;
+  background: #e9ecef;
+  cursor: not-allowed;
+}

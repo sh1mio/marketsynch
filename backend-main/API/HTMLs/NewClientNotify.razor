@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация о клиенте</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+            .card h2 {
+                color: #333;
+                margin-bottom: 15px;
+            }
+
+            .card p {
+                margin: 5px 0;
+                color: #666;
+            }
+
+            .card .label {
+                font-weight: bold;
+                margin-right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Информация о новом клиенте</h2>
+
+        <p><span class="label">Название компании:</span> {companyName}</p>
+        <p><span class="label">ИНН:</span> {inn}</p>
+        <p><span class="label">ОГРН:</span> {ogrn}</p>
+
+        <p><span class="label">ФИО:</span> {fio}</p>
+        <p><span class="label">Телефон:</span> {phone}</p>
+        <p><span class="label">Email:</span> {mail}</p>
+        <p>{dataInfo}</p>
+    </div>
+</body>
+</html>

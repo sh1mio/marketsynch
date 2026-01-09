@@ -1,0 +1,61 @@
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.deps.json
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfoInputs.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfo.cs
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.sourcelink.json
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\refint\Market.Domain.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\ref\Market.Domain.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.AssemblyReference.cache
+C:\Users\Кирилл Максимович\Desktop\СиНхрон.Маркет\Market\Market.Domain\obj\Debug\net9.0\Market.D.7135A63C.Up2Date
+C:\Projects\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.deps.json
+C:\Projects\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.dll
+C:\Projects\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.pdb
+C:\Projects\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Projects\Market\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.AssemblyReference.cache
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfoInputs.cache
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfo.cs
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.D.7135A63C.Up2Date
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.dll
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\refint\Market.Domain.dll
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\Market.Domain.pdb
+C:\Projects\Market\Market.Domain\obj\Debug\net9.0\ref\Market.Domain.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.deps.json
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.AssemblyReference.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfoInputs.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfo.cs
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.D.7135A63C.Up2Date
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\refint\Market.Domain.dll
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.pdb
+C:\Users\ak1do\Desktop\backend-main\Market.Domain\obj\Debug\net9.0\ref\Market.Domain.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.deps.json
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\bin\Debug\net9.0\Market.Domain.Abstractions.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.AssemblyReference.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfoInputs.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.AssemblyInfo.cs
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.D.7135A63C.Up2Date
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\refint\Market.Domain.dll
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\Market.Domain.pdb
+C:\Users\ak1do\Desktop\Project\backend-main\Market.Domain\obj\Debug\net9.0\ref\Market.Domain.dll

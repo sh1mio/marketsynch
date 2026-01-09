@@ -1,0 +1,101 @@
+.myorders_page {
+    background: #f8f7fa;
+    min-height: 600px;
+    padding: 2.7em 0 3.5em 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.myorders_title {
+    font-size: 2em;
+    color: #31425c;
+    font-weight: 400;
+    margin-bottom: 2em;
+    text-align: left;
+    width: 100%;
+    max-width: 1200px;
+    margin-left: 2em;
+}
+.myorders_container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.4em;
+}
+.myorder_card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 1px 9px 0 rgba(34,37,39,0.12);
+    padding: 1.45em 1.4em 1.2em 1.8em;
+    transition: box-shadow .2s;
+    border: 1px solid #e2e2e5;
+    min-width: 290px;
+    margin-bottom: 0.8em;
+}
+.myorder_card:hover {
+    box-shadow: 0 4px 16px 0 #4ccd9217;
+    border:1px solid #A7D3C5;
+}
+.myorder_num {
+    font-size: 1.07em;
+    color: #bbb;
+    margin-bottom: 0.35em;
+    font-family: 'Consolas', monospace;
+}
+.myorder_title {
+    font-size: 1.33em;
+    color: #214238;
+    font-weight: 500;
+    margin-bottom: 0.35em;
+}
+.myorder_desc {
+    font-size: 0.96em;
+    color: #484B4D;
+    margin-bottom: 1em;
+    line-height: 1.42em;
+    opacity: 0.84;
+}
+.myorder_actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 0.2em;
+}
+.myorder_btn {
+    border-radius: 7px;
+    padding: 0.35em 1.4em;
+    border: 1px solid #b3b5bb;
+    background: #f6f8f9;
+    color: #2C3950;
+    font-size: 1em;
+    font-weight: 400;
+    margin-right: 0.6em;
+    margin-bottom: 0.3em;
+    cursor: pointer;
+    transition: border .17s, background .17s;
+}
+.myorder_green { border: 1px solid #4CCD92; color: #3DA35D; background:#e6f3e6; }
+.myorder_btn:hover { background:#e6f3e6; border:1px solid #76d9a9; color: #329e54; }
+.myorder_comments {
+    color: #61ad9c;
+    margin-left: 8px;
+    font-size: 0.97em;
+}
+.myorder_date {
+    font-size: 1em;
+    color: #7B8A99;
+    opacity: .89;
+    margin-left: auto;
+    font-style: italic;
+    margin-top: 0.3em;
+}
+.myorder_top_actions {
+    display: flex; gap: 1.2em; justify-content: flex-end; align-items: center; margin-bottom: 0.3em; }
+.myorder_edit { color:#4CCD92; font-size:0.98em; cursor:pointer; transition:color .21s; text-decoration:underline; border:none; background:none;}
+.myorder_edit:hover { color:#258F6A; }
+.myorder_delete { color:#F04747; font-size:1em; cursor:pointer; border:none; background:none; margin-left:0.46em;}
+.myorders_back_btn { margin-top: 1.6em; margin-left: 2em; padding: 7px 25px; border-radius: 8px; border: 1px solid #bbb; background: #fff; color: #3b3b3b; font-size: 1.04em; cursor: pointer; transition:background 0.17s;}
+.myorders_back_btn:hover { background: #fbfbfd; border-color: #52C99C; color: #1b5d45;}

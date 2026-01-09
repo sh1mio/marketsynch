@@ -1,0 +1,27 @@
+.user_type_toggle {
+    display: flex;
+    gap: 0.5em;
+    margin-bottom: 2em;
+}
+
+.user_type_button {
+    padding: 0.6em 1.5em;
+    border: none;
+    border-radius: 7px;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: all 0.3s;
+    background-color: #E8E8E8;
+    color: #2C3950;
+    font-weight: 500;
+}
+
+.user_type_button.active {
+    background-color: #50C878;
+    color: white;
+}
+
+.user_type_button:hover {
+    opacity: 0.9;
+}
+

@@ -1,0 +1,37 @@
+.avatar-uploader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7em;
+}
+.avatar-preview {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background-color: #eee;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3em;
+}
+.avatar-placeholder {
+  color: #aaa;
+}
+.avatar-upload-btn {
+  padding: 9px 27px;
+  border-radius: 6px;
+  border: none;
+  background: var(--main-color, #50C878);
+  color: #fff;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+.avatar-upload-btn:hover {
+  background: #37975b;
+}

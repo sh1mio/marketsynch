@@ -1,0 +1,38 @@
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    color: #2C3950B2;
+}
+
+.input label {
+    font-size: 0.9em;
+    font-weight: 500;
+    color: #2C3950;
+}
+
+.input input {
+    height: 2.5em;
+    border-radius: 7px;
+    border: 1px solid #ddd;
+    padding: 0.7em 1em;
+    font-size: 1em;
+    font-family: inherit;
+    color: #2C3950;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.input input:focus {
+    outline: none;
+    border-color: #50C878;
+    box-shadow: 0 0 0 3px rgba(80, 200, 120, 0.1);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    color: #2C3950B2;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+

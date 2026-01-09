@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подтверждение электронной почты</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header img {
+            width: 100px;
+            height: auto;
+        }
+        .content {
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: flex;
+            justify-content: center;
+            padding: 10px 20px;
+            margin-top: 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        .footer {
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="ССЫЛКА" alt="Логотип">
+            <h2>Добро пожаловать!</h2>
+        </div>
+        <div class="content">
+            <p>Здравствуйте, {name}!</p>
+            <p>Для завершения регистрации, пожалуйста, подтвердите свой email.</p>
+            <p>Нажмите на кнопку ниже:</p>
+            <a href="{confirmLink}" class="btn">Подтвердить email</a>
+        </div>
+        <div class="footer">
+            <p>Если вы не запрашивали подтверждение email, пожалуйста, игнорируйте это письмо.</p>
+            <p>Этот процесс безопасен и необходим для защиты вашего аккаунта.</p>
+        </div>
+    </div>
+</body>
+</html>

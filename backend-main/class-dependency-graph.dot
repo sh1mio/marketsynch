@@ -1,0 +1,122 @@
+digraph CSharpDependencies {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=14, splines=sprite, overlap=false, nodesep=0.2, ranksep=0.8];
+  node [shape=box, style=filled, fillcolor=lightblue, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9];
+  // Cycle highlighting
+  edge [color="#FF0000", penwidth=2.0];
+
+
+  subgraph "cluster_API" {
+    label="API (net9.0)";
+    style="filled";
+    color="lightgray";
+
+    "API.BuilderDbConfigurationExtension" [label="BuilderDbConfigurationExtension", fillcolor=white, tooltip="API.Interface.APIConfigurationsExtensions.WebApplicationBuilderConfigurations.BuilderDbConfigurationExtension"];
+    "API.SwaggerCofig" [label="SwaggerCofig", fillcolor=white, tooltip="API.Interface.APIConfigurationsExtensions.WebApplicationBuilderConfigurations.SwaggerCofig"];
+    "API.WebApplicationBuilderExtension" [label="WebApplicationBuilderExtension", fillcolor=white, tooltip="API.Interface.APIConfigurationsExtensions.WebApplicationBuilderConfigurations.WebApplicationBuilderExtension"];
+    "API.WebApplicationExtension" [label="WebApplicationExtension", fillcolor=white, tooltip="API.Interface.APIConfigurationsExtensions.WebApplicationConfigurations.WebApplicationExtension"];
+    "API.AuthController" [label="AuthController", fillcolor=white, tooltip="API.Interface.Controllers.AuthController"];
+    "API.CommentsController" [label="CommentsController", fillcolor=white, tooltip="API.Interface.Controllers.CommentControllers.CommentsController"];
+    "API.FileController" [label="FileController", fillcolor=white, tooltip="API.Interface.Controllers.FileController"];
+    "API.DirectionsController" [label="DirectionsController", fillcolor=white, tooltip="API.Interface.Controllers.OrderControllers.DirectionsController"];
+    "API.LocationsController" [label="LocationsController", fillcolor=white, tooltip="API.Interface.Controllers.OrderControllers.LocationsController"];
+    "API.OrdersController" [label="OrdersController", fillcolor=white, tooltip="API.Interface.Controllers.OrderControllers.OrdersController"];
+    "API.SubDirectionsController" [label="SubDirectionsController", fillcolor=white, tooltip="API.Interface.Controllers.OrderControllers.SubDirectionsController"];
+    "API.SubscriptionInfosController" [label="SubscriptionInfosController", fillcolor=white, tooltip="API.Interface.Controllers.SubscriptionControllers.SubscriptionInfosController"];
+    "API.ActiveSubscriptionsController" [label="ActiveSubscriptionsController", fillcolor=white, tooltip="API.Interface.Controllers.UserControllers.ActiveSubscriptionsController"];
+    "API.RolesController" [label="RolesController", fillcolor=white, tooltip="API.Interface.Controllers.UserControllers.RolesController"];
+    "API.UsersController" [label="UsersController", fillcolor=white, tooltip="API.Interface.Controllers.UserControllers.UsersController"];
+  }
+
+  subgraph "cluster_Market.Domain" {
+    label="Market.Domain (net9.0)";
+    style="filled";
+    color="lightgray";
+
+    "Market.Domain.Comment" [label="Comment", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.CommentEntities.Comment"];
+    "Market.Domain.Direction" [label="Direction", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.OrderEntities.Direction"];
+    "Market.Domain.FileModel" [label="FileModel", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.OrderEntities.FileModel"];
+    "Market.Domain.Location" [label="Location", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.OrderEntities.Location"];
+    "Market.Domain.Order" [label="Order", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.OrderEntities.Order"];
+    "Market.Domain.SubDirection" [label="SubDirection", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.OrderEntities.SubDirection"];
+    "Market.Domain.Subs" [label="Subs", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.SubscriptionEntities.Subs"];
+    "Market.Domain.ActiveSubscription" [label="ActiveSubscription", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.UserEntities.ActiveSubscription"];
+    "Market.Domain.Role" [label="Role", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.UserEntities.Role"];
+    "Market.Domain.User" [label="User", fillcolor=white, tooltip="Market.Domain.Entities.BusinessEntities.UserEntities.User"];
+    "Market.Domain.PagedResult" [label="PagedResult", fillcolor=white, tooltip="Market.Domain.Entities.PagedResult"];
+    "Market.Domain.AuthMapperExtension" [label="AuthMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.AuthMapper.AuthMapperExtension"];
+    "Market.Domain.CommentMapperExtension" [label="CommentMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.CommentMapping.CommentMapperExtension"];
+    "Market.Domain.DirectionMapperExtension" [label="DirectionMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.OrderMapper.DirectionMapperExtension"];
+    "Market.Domain.LocationMapperExtension" [label="LocationMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.OrderMapper.LocationMapperExtension"];
+    "Market.Domain.OrderMapperExtension" [label="OrderMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.OrderMapper.OrderMapperExtension"];
+    "Market.Domain.SubDirectionMapperExtension" [label="SubDirectionMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.OrderMapper.SubDirectionMapperExtension"];
+    "Market.Domain.SubscriptionMapperExtension" [label="SubscriptionMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.SubscriptionMapper.SubscriptionMapperExtension"];
+    "Market.Domain.ActiveSubscriptionMapperExtension" [label="ActiveSubscriptionMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.UserMapper.ActiveSubscriptionMapperExtension"];
+    "Market.Domain.RoleMapperExtension" [label="RoleMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.UserMapper.RoleMapperExtension"];
+    "Market.Domain.UserMapperExtension" [label="UserMapperExtension", fillcolor=white, tooltip="Market.Domain.Mapper.UserMapper.UserMapperExtension"];
+  }
+
+  subgraph "cluster_Market.Domain.Abstractions" {
+    label="Market.Domain.Abstractions (net9.0)";
+    style="filled";
+    color="lightgray";
+
+    "Market.Domain.Abstractions.MapperExtension" [label="MapperExtension", fillcolor=white, tooltip="Market.Domain.Abstractions.Mapper.MapperExtension"];
+  }
+
+  subgraph "cluster_Market.Infrastructure" {
+    label="Market.Infrastructure (net9.0)";
+    style="filled";
+    color="lightgray";
+
+    "Market.Infrastructure.AuthService" [label="AuthService", fillcolor=white, tooltip="Market.Infrastructure.Services.AuthService"];
+    "Market.Infrastructure.EncryptService" [label="EncryptService", fillcolor=white, tooltip="Market.Infrastructure.Services.EncryptService"];
+    "Market.Infrastructure.EmailSender" [label="EmailSender", fillcolor=white, tooltip="Market.Infrastructure.Services.EmailSender"];
+    "Market.Infrastructure.PasswordService" [label="PasswordService", fillcolor=white, tooltip="Market.Infrastructure.Services.PasswordService"];
+    "Market.Infrastructure.SubscriptionService" [label="SubscriptionService", fillcolor=white, tooltip="Market.Infrastructure.Services.SubscriptionService"];
+    "Market.Infrastructure.BaseRepository" [label="BaseRepository", fillcolor=white, tooltip="Market.Infrastructure.Storage.BaseRepository"];
+    "Market.Infrastructure.DataManipulationDTO" [label="DataManipulationDTO", fillcolor=white, tooltip="Market.Infrastructure.Storage.DataManipulations.DataManipulationDTO"];
+    "Market.Infrastructure.DataManipulationQueryExtension" [label="DataManipulationQueryExtension", fillcolor=white, tooltip="Market.Infrastructure.Storage.DataManipulations.DataManipulationQueryExtension"];
+    "Market.Infrastructure.SqLiteDbContext" [label="SqLiteDbContext", fillcolor=white, tooltip="Market.Infrastructure.Storage.SqLiteDbContext"];
+  }
+
+  "API.WebApplicationBuilderExtension" -> "Market.Infrastructure.AuthService" [penwidth=1.5];
+  "API.AuthController" -> "Market.Infrastructure.DataManipulationDTO" [penwidth=1.5];
+  "API.AuthController" -> "Market.Domain.Role" [penwidth=1.5];
+  "API.AuthController" -> "Market.Domain.User" [penwidth=1.5];
+  "API.CommentsController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.FileController" -> "Market.Infrastructure.DataManipulationDTO" [penwidth=1.5];
+  "API.FileController" -> "Market.Domain.FileModel" [penwidth=1.5];
+  "API.DirectionsController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.LocationsController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.OrdersController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.SubDirectionsController" -> "Market.Domain.SubDirection" [penwidth=1.5];
+  "API.SubDirectionsController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.SubscriptionInfosController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.ActiveSubscriptionsController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.RolesController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.UsersController" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "API.UsersController" -> "Market.Infrastructure.DataManipulationDTO" [penwidth=1.5];
+  "API.UsersController" -> "Market.Domain.Role" [penwidth=1.5];
+  "Market.Domain.FileModel" -> "Market.Domain.Order" [penwidth=1.5, color="#FF0000", penwidth=2.0, fontcolor="#FF0000", label="cycle"];
+  "Market.Domain.Order" -> "Market.Domain.Location" [penwidth=1.5];
+  "Market.Domain.Order" -> "Market.Domain.User" [penwidth=1.5];
+  "Market.Domain.Order" -> "Market.Domain.Direction" [penwidth=1.5];
+  "Market.Domain.Order" -> "Market.Domain.SubDirection" [penwidth=1.5];
+  "Market.Domain.Order" -> "Market.Domain.FileModel" [penwidth=1.5, color="#FF0000", penwidth=2.0, fontcolor="#FF0000", label="cycle"];
+  "Market.Domain.SubDirection" -> "Market.Domain.Direction" [penwidth=1.5];
+  "Market.Domain.Subs" -> "Market.Domain.Role" [penwidth=1.5];
+  "Market.Domain.ActiveSubscription" -> "Market.Domain.User" [penwidth=1.5];
+  "Market.Domain.CommentMapperExtension" -> "Market.Domain.User" [penwidth=1.5];
+  "Market.Domain.RoleMapperExtension" -> "Market.Domain.Role" [penwidth=1.5];
+  "Market.Domain.UserMapperExtension" -> "Market.Domain.Role" [penwidth=1.5];
+  "Market.Domain.UserMapperExtension" -> "Market.Domain.User" [penwidth=1.5];
+  "Market.Infrastructure.SubscriptionService" -> "Market.Domain.ActiveSubscription" [penwidth=1.5];
+  "Market.Infrastructure.BaseRepository" -> "Market.Domain.PagedResult" [penwidth=1.5];
+  "Market.Infrastructure.SqLiteDbContext" -> "Market.Domain.Role" [penwidth=1.5];
+  "Market.Infrastructure.SqLiteDbContext" -> "Market.Domain.Direction" [penwidth=1.5];
+  "Market.Infrastructure.SqLiteDbContext" -> "Market.Domain.SubDirection" [penwidth=1.5];
+  "Market.Infrastructure.SqLiteDbContext" -> "Market.Domain.User" [penwidth=1.5];
+  "Market.Infrastructure.SqLiteDbContext" -> "Market.Domain.Location" [penwidth=1.5];
+  "Market.Infrastructure.SqLiteDbContext" -> "Market.Domain.Order" [penwidth=1.5];
+}

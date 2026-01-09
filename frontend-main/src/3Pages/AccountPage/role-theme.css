@@ -1,0 +1,21 @@
+/* Основная тема заказчика (по умолчанию) */
+.site-customer body,
+body.site-customer {
+  --main-color: #50C878;
+  --bg-color: #fff;
+  --header-color: #2C3950;
+  --accent-color: #50C878;
+  --badge-color: #fff8e1; /* мягкий фон */
+}
+
+/* Основная тема подрядчика */
+.site-contractor body,
+body.site-contractor {
+  --main-color: #7B68EE;
+  --bg-color: #f3f1fa;
+  --header-color: #312651;
+  --accent-color: #7B68EE;
+  --badge-color: #e0e4fd;
+}
+
+/* Для глобальных классов можно делать цветовые переменные через var() */

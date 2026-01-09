@@ -1,0 +1,176 @@
+.subscribe_page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: calc(100vh - 200px);
+    background: #F8F7FA;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 3em;
+}
+
+.subscribe_decorative_lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.subscribe_page h1 {
+    margin-top: 2.5em;
+    margin-bottom: 1.5em;
+    color: #2C3950;
+    font-size: 2.5em;
+    font-weight: 500;
+    text-align: left;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.subscribe_cards {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    width: 100%;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    max-width: 1200px;
+    z-index: 2;
+}
+
+.subscribe_card {
+    background: #fff;
+    border-radius: 9px;
+    box-shadow: 0 4px 18px 0 rgba(34,37,39,0.15);
+    width: 330px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.25s;
+}
+.subscribe_card:hover {
+    box-shadow: 0 8px 24px 0 rgba(34,37,39,0.25);
+}
+.card_top {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    color: #fff;
+    padding-bottom: 1.2em;
+    font-size: 2em;
+}
+.card_top--start { background: linear-gradient(90deg, #45C07A 0%, #224848 100%); }
+.card_top--comfort { background: linear-gradient(90deg, #8C74F6 0%, #461F60 100%); }
+.card_top--business { background: linear-gradient(90deg, #F67070 0%, #522218 90%); }
+
+.card_period {
+    margin-top: 0.6em;
+    font-size: 0.97em;
+    color: #fff;
+    background: rgba(44,57,80,0.18);
+    border-radius: 12px;
+    display: inline-block;
+    padding: 0.13em 1.3em;
+    font-weight: 400;
+}
+.card_title {
+    margin-top: 1.3em;
+    font-weight: 400;
+    color: #2C3950;
+    font-size: 1.3em;
+}
+.card_descr {
+    color: #999;
+    font-size: 0.89em;
+    text-align: center;
+    min-height: 1.6em;
+    margin-bottom: 1.15em;
+}
+.card_features {
+    text-align: left;
+    color: #333;
+    font-size: 1em;
+    margin-bottom: 2.5em;
+    padding-inline: 2em;
+    min-height: 7em;
+}
+.card_features li {
+    margin-bottom: 0.7em;
+    list-style: none;
+}
+.card_features li:before {
+    content: "✔ ";
+    color: #50C878;
+    font-weight: bold;
+    font-size: 1.18em;
+}
+.card_buy {
+    background: #BEE3C5; /* будет перекрываться своим цветом */
+    color: white;
+    width: 85%;
+    font-size: 1.12em;
+    border-radius: 6px;
+    padding: 0.7em 0;
+    border: none;
+    margin-bottom: 2em;
+    margin-top: 1.2em;
+    cursor: pointer;
+    transition: background 0.25s;
+}
+.card_buy--start { background: linear-gradient(90deg, #45C07A 0%, #224848 100%); }
+.card_buy--comfort { background: linear-gradient(90deg, #8C74F6 0%, #461F60 100%); }
+.card_buy--business { background: linear-gradient(90deg, #F67070 0%, #522218 90%); }
+.card_buy:hover { filter: brightness(0.95);}
+
+.subscribe_actions {
+    margin-top: 2em;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 1200px;
+    gap: 2.5em;
+    z-index: 3;
+}
+.subscribe_actions .subscribe_finish {
+    background: #50C878;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 0.8em 2.3em;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-left: auto;
+    font-weight: 500;
+}
+.subscribe_actions .subscribe_finish:hover{
+    background: #329e54;
+}
+.subscribe_actions .subscribe_back {
+    margin-left: 2em;
+    color: #2C3950;
+    text-decoration: underline;
+    font-size: 1em;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+@media (max-width:1000px) {
+    .subscribe_cards { flex-direction:column; align-items: center; gap: 2.2em; }
+}
+@media (max-width:600px) {
+    .subscribe_page h1 {font-size:1.18em;}
+    .subscribe_cards {flex-direction:column; gap: 2em;}
+    .subscribe_card{width:97vw;}
+    .subscribe_actions{flex-direction:column;gap:1.5em;align-items:stretch;}
+}

@@ -1,0 +1,37 @@
+.direction_card {
+    background: linear-gradient(135deg, #8ac3c2 0%, #607c7c 100%);
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    height: 420px;
+    min-width: 300px;
+    max-width: 360px;
+    box-shadow: 0 2px 12px #33414722;
+    overflow: hidden;
+    margin: 8px 12px;
+}
+.direction_card .text {
+    padding: 2em 1.5em 1.5em 1.5em;
+    z-index: 2;
+}
+.direction_card h4 {
+    color: #fff;
+    font-size: 2em;
+    margin: 0 0 0.5em 0;
+    font-weight: bold;
+}
+.direction_card p {
+    margin: 0.4em 0 0 0;
+    font-size: 1.05em;
+    color: #eaf6f3;
+}
+.direction_card .img {
+    height: 58%;
+    background-size: cover;
+    background-position: center;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    margin-top: auto;
+    min-height: 180px;
+    box-shadow: 0 -1px 6px #29292922;
+}

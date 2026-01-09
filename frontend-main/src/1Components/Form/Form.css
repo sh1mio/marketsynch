@@ -1,0 +1,19 @@
+form {
+    min-width: 300px;
+    max-width: 450px;
+    width: 90vw;
+    border: none;
+    padding: 3em 4em;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+form button.main_button {
+    width: 100% !important;
+    padding: 0.8em 2rem;
+    margin-top: 0.5em;
+    border-radius: 7px;
+    font-size: 1em;
+}

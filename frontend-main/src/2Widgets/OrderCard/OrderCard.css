@@ -1,0 +1,117 @@
+.order_card {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    padding: 24px 32px 20px 32px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px rgba(44, 57, 80, 0.05);
+    transition: box-shadow 0.2s;
+}
+
+.order_card:hover {
+    box-shadow: 0px 4px 12px rgba(44, 57, 80, 0.1);
+}
+
+.order_id {
+    color: #2C3950;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    opacity: 0.7;
+    margin-bottom: 12px;
+}
+
+.order_title {
+    color: #2C3950;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    margin: 0 0 16px 0;
+}
+
+.order_description {
+    color: #2C3950;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    opacity: 0.7;
+    margin: 0 0 24px 0;
+    min-height: 60px;
+}
+
+.order_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f0;
+    gap: 20px;
+}
+
+.order_actions {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.action_btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.action_btn:hover {
+    opacity: 0.8;
+}
+
+.direction_btn {
+    background-color: #82B1B3;
+    color: white;
+}
+
+.subspecies_btn {
+    background-color: #50C878;
+    color: white;
+}
+
+.order_comments {
+    flex: 1;
+    text-align: center;
+    color: #82B1B3;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.order_dates {
+    color: #2C3950;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .order_footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    
+    .order_comments {
+        text-align: left;
+    }
+    
+    .order_dates {
+        text-align: left;
+    }
+}

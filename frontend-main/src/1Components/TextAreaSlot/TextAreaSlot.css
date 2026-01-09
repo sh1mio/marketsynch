@@ -1,0 +1,31 @@
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    color: #2C3950B2;
+}
+
+.input label {
+    font-size: 0.9em;
+    font-weight: 500;
+    color: #2C3950;
+}
+
+.input textarea {
+    min-height: 120px;
+    border-radius: 7px;
+    border: 1px solid #ddd;
+    padding: 0.7em 1em;
+    font-size: 1em;
+    font-family: inherit;
+    color: #2C3950;
+    resize: vertical;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.input textarea:focus {
+    outline: none;
+    border-color: #50C878;
+    box-shadow: 0 0 0 3px rgba(80, 200, 120, 0.1);
+}

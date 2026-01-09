@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API</name>
+    </assembly>
+    <members>
+        <member name="M:API.Interface.Controllers.AuthController.Register(Market.Domain.Entities.BusinessEntities.AuthEntitites.RegisterUserDTO)">
+            <summary>
+            Конечная точка для регистрации
+            </summary>
+            <param name="dto">Объект, содержащий в себе все нужные данные для регистрации</param>
+            <returns>Ничего не возвращает. Результатом является добавление пользователя в сервис</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.AuthController.Login(Market.Domain.Entities.BusinessEntities.AuthEntitites.LoginUserDTO)">
+            <summary>
+            Конечная точка для входа
+            </summary>
+            <param name="dto">Логин(ИНН, номер телефона или почта) и пароль</param>
+            <returns>Пара токенов: refresh и access</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.AuthController.RefreshTokens(Market.Domain.Entities.BusinessEntities.AuthEntitites.TokenRefreshDTO)">
+            <summary>
+            Конечная точка для обновления пары токенов
+            </summary>
+            <param name="dto">Пара токенов</param>
+            <returns>Пара новых токенов</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.AuthController.ConfirmedMail(System.String,System.Boolean)">
+            <summary>
+            Конечная точка для подтвержедния почты
+            </summary>
+            <param name="mailToken">токен с почтой</param>
+            <returns>Страница подтверждения почты</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.CommentControllers.CommentsController.GetById(System.Guid)">
+            <summary>
+            123
+            </summary>
+            <param name="id">321</param>
+            <returns>222</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.PersonalAccountController.Get">
+            <summary>
+            Конечная точка для получения информации о личном кабинете
+            </summary>
+            <returns>Объект, представляющий информацию о пользователе</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.PersonalAccountController.Update(Market.Domain.Entities.BusinessEntities.UserEntities.UpdateUserDTO)">
+            <summary>
+            Конечная точка для обновления информации о пользователе
+            </summary>
+            <param name="dto">Объект, представляющий допустимые поля для обновления</param>
+            <returns>Статус обновления</returns>
+        </member>
+        <member name="M:API.Interface.Controllers.PersonalAccountController.Delete">
+            <summary>
+            Конечная точка для удаления пользователя
+            </summary>
+            <returns>Статус удаления</returns>
+        </member>
+    </members>
+</doc>
